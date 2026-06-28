@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Hatirjheel Complete Loop",
+    "shortDescription": "A premium 16km smooth lakeside loop inside the heart of Dhaka.",
+    "longDescription": "Hatirjheel is the paradise for Dhaka cyclists. This complete loop offers an uninterrupted riding experience if you hit the track early in the morning. With dedicated walkways and stunning bridge views, it provides a perfect balance of cardio and scenic beauty.",
+    "distance": "16 km",
+    "estimatedTime": "45 mins - 1 hour",
+    "routeImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8wVOBHAugyOCyuhHqEljGtzEqEF2JC8vcIbtle9879w&s=10",
+    "keyPoints": [
+      "Rampura Bridge",
+      "Kunipara Takeoff",
+      "Police Plaza",
+      "Karwan Bazar Link Loop"
+    ],
+    "roadCondition": "Excellent (Smooth asphalt, fully pitched, minimal potholes)",
+    "trafficLevel": "Low (5 AM - 7 AM), Heavy (Office hours)",
+    "bestTime": "5:00 AM - 6:30 AM (Morning) or 10:00 PM onwards",
+    "difficulty": "Easy to Moderate",
+    "cyclistTips": "Watch out for unexpected pedestrians on the main road and avoid the high-speed curves during busy hours. Front and rear lights are mandatory for night rides."
+  },
+  {
+    "id": 2,
+    "name": "Purbachal Expressway (300 Feet)",
+    "shortDescription": "A high-speed, long-distance straight route perfect for endurance testing.",
+    "longDescription": "The Purbachal Expressway, popularly known as 300 Feet, features a massive 12-lane highway. It is ideal for road cyclists looking to maintain constant high speeds and train for endurance. The wide open air and parallel service roads make it highly attractive.",
+    "distance": "25 km",
+    "estimatedTime": "1.5 hours",
+    "routeImage": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600",
+    "keyPoints": [
+      "Kuril Flyover",
+      "Mastul Anchor Point",
+      "Kanchan Bridge",
+      "Purbachal New Town"
+    ],
+    "roadCondition": "World Class (Flat highway, perfect lane markings, wide service lanes)",
+    "trafficLevel": "Moderate (High-speed heavy vehicles on main lanes, safe service lanes)",
+    "bestTime": "6:00 AM - 8:00 AM (Fresh breeze and clear view)",
+    "difficulty": "Moderate",
+    "cyclistTips": "Always stick to the leftmost service lanes. The strong headwinds can tire you out quickly, so draft behind fellow riders if you are in a group. Hydration is key here as there is very little shade."
+  },
+  {
+    "id": 3,
+    "name": "Dhanmondi Lake & Residential Inside Track",
+    "shortDescription": "A refreshing, calm, and green route dodging the main city traffic.",
+    "longDescription": "If you want to enjoy cycling amidst nature without leaving the city, the inner roads of Dhanmondi and the perimeter of Dhanmondi Lake are perfect. It is full of old trees, small bridges, and peaceful residential crossways.",
+    "distance": "8 km",
+    "estimatedTime": "35 mins",
+    "routeImage": "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?w=600",
+    "keyPoints": [
+      "Rabindra Sarobar",
+      "Dhanmondi Road 32",
+      "Medinova Corner",
+      "Satmasjid Road Inner Alley"
+    ],
+    "roadCondition": "Good (Mostly good, but watch out for speed breakers and rickshaw traffic)",
+    "trafficLevel": "Medium (Mostly rickshaws and private cars, very slow-moving)",
+    "bestTime": "Friday Mornings (6:00 AM - 9:00 AM)",
+    "difficulty": "Easy",
+    "cyclistTips": "There are numerous speed breakers on Dhanmondi residential roads, so keep your brakes checked. Perfect route for hybrid or mountain bikes (MTB) rather than pure road bikes."
+  },
+  {
+    "id": 4,
+    "name": "Diabari (Uttara Sector 15) Explorer",
+    "shortDescription": "An open-sky route featuring Kashbon fields and the Metro Rail backdrop.",
+    "longDescription": "Diabari offers a unique suburban vibe with wide open spaces and the beautiful elevated Metro Rail track running parallel. During autumn, cycling through the Kashbon fields while watching the trains pass by is an elite experience.",
+    "distance": "12 km",
+    "estimatedTime": "45 mins",
+    "routeImage": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzAKzPOvhTn5w7vdgBMcLrjFRgi8WR4hYxQw-rMW_9AA&s=10",
+    "keyPoints": [
+      "Uttara House Building",
+      "Diabari Golchottor",
+      "Metro Rail Station 3",
+      "Goran Chatbari Bridge"
+    ],
+    "roadCondition": "Good to Moderate (Some inner dirt roads exist, main roads are nicely pitched)",
+    "trafficLevel": "Low to Medium (Fewer heavy vehicles, more recreational cars/bikes)",
+    "bestTime": "4:00 PM - 6:00 PM (Great for sunset views)",
+    "difficulty": "Easy",
+    "cyclistTips": "Perfect track to enjoy with friends. If you take the inner off-road trails near the water bodies, make sure your tires have enough tread/grip."
+  },
+  {
+    "id": 5,
+    "name": "Ramna Park To National Parliament Circuit",
+    "shortDescription": "A heritage tour ride covering Dhaka’s most iconic institutional landmarks.",
+    "longDescription": "This route connects the historic Ramna Park area to the majestic National Parliament House (Sangshad Bhaban). Passing through TSC, Dhaka University area, and Manik Mia Avenue, it gives you a clean and VIP vibe with broad, well-maintained roads.",
+    "distance": "14 km",
+    "estimatedTime": "50 mins",
+    "routeImage": "https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=600",
+    "keyPoints": [
+      "Ramna Gate",
+      "TSC (Dhaka University)",
+      "Shahbagh Complex",
+      "Manik Mia Avenue (Parliament)"
+    ],
+    "roadCondition": "Very Good (VIP zone, premium quality road carpet, clean tracks)",
+    "trafficLevel": "High during weekdays, Extremely peaceful on Friday mornings",
+    "bestTime": "Friday or Saturday (5:30 AM - 7:30 AM)",
+    "difficulty": "Easy to Moderate",
+    "cyclistTips": "Manik Mia Avenue has a massive open space where you can practice sprinting. Be respectful of VIP security restrictions around the Parliament area and do not block the main gates."
+  }
+]
